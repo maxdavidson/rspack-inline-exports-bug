@@ -7,6 +7,6 @@
     "build": "rspack"
   },
   "devDependencies": {
-    "@rspack/cli": "1.7.0"
+    "@rspack/cli": "2.0.1"
   }
 }
